@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Actualizar Datos - IMC Salud</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f0f8ff;
+        }
+        .form-card {
+            max-width: 500px;
+            margin: 60px auto;
+            background-color: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Barra de navegación superior -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+        <span class="navbar-brand">IMC Salud</span>
+        <div class="mx-auto text-white">
+            Actualizar Datos
+        </div>
+        <form class="d-flex" action="{{ url_for('logout') }}" method="get">
+            <button class="btn btn-outline-light btn-sm" type="submit">🔓 Cerrar sesión</button>
+        </form>
+    </div>
+</nav>
+
+<!-- Contenido -->
+<div class="form-card">
+    <h4 class="text-center text-primary mb-4">🔄 Actualizar Peso y Altura</h4>
+
+    <form method="post">
+        <div class="mb-3">
+            <label for="peso" class="form-label">Peso (kg):</label>
+            <input type="number" class="form-control" id="peso" name="peso" step="0.1" required>
+        </div>
+        <div class="mb-3">
+            <label for="altura" class="form-label">Altura (m):</label>
+            <input type="number" class="form-control" id="altura" name="altura" step="0.01" required>
+        </div>
+        <button type="submit" class="btn btn-success w-100">💾 Guardar</button>
+    </form>
+
+    <div class="text-center mt-3">
+        <a href="{{ url_for('perfil') }}" class="btn btn-outline-secondary">🔙 Volver al perfil</a>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

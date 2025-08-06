@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuevo Registro</title>
+</head>
+<body>
+    <h1>Agregar Registro de Seguimiento</h1>
+    <form action="/nuevo_registro" method="post">
+        <label>Usuario:
+            <select name="usuario_id">
+                {% for u in usuarios %}
+                    <option value="{{ u[0] }}">{{ u[1] }}</option>
+                {% endfor %}
+            </select>
+        </label><br>
+        <label>Peso (kg): <input type="number" step="0.1" name="peso" required></label><br>
+        <label>Altura (m): <input type="number" step="0.01" name="altura" required></label><br>
+        <button type="submit">Guardar Registro</button>
+    </form>
+    <a href="/">Volver al inicio</a> |
+    <a href="/historial">Ver Historial</a>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado IMC</title>
+</head>
+<body>
+    <h1>Hola {{ nombre }}</h1>
+    <p>Tu IMC es: <strong>{{ imc }}</strong></p>
+    <p>Clasificación: <strong>{{ clasificacion }}</strong></p>
+
+<h2>¿Quieres ver tu rutina y dieta semanal?</h2>
+<a href="/planes/{{ usuario_id }}">Ver plan semanal</a>
+<a href="/historial">Ver historial</a> |
+<a href="/nuevo_registro">Agregar nuevo seguimiento</a>
+
+
+</body>
+</html>
